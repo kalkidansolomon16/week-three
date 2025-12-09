@@ -1,0 +1,5 @@
+outs:
+- md5: 74b53378ae0252ecf269d43f8c08ac2e
+  size: 48
+  hash: md5
+  path: dvc_demo.csv
